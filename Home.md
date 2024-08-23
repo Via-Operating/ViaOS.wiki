@@ -1,0 +1,15 @@
+# Welcome to the Via wiki!
+
+Via is an open-sourced, free operating system designed to break rules of all operating systems, which is allowing users to do whatever they want. Via includes features to make it become a user-friendly GUI-based operating system for simple needs, to advanced low-level development services. Via is also open to any contributions, so if a feature is missing or a bug is found. You have freedom to fix it.
+
+## Wiki contents
+
+
+
+
+
+
+
+
+## Legal
+`VIA HOLDS NO RESPONSIBILITY FOR ANY UNETHICAL, ILLEGAL, OR UNAUTHORIZED USE OF THE SYSTEM, TOOLS, LIBRARIES, OR OTHER SERVICES PROVIDED BY THE VIA PROJECT. ALL USE OF VIA SOFTWARE AND SERVICES IS AT THE USER'S OWN RISK. BY USING VIA OS, YOU AGREE TO INDEMNIFY AND HOLD HARMLESS THE CREATORS, CONTRIBUTORS, AND MAINTAINERS OF THE VIA PROJECT FROM ANY CLAIMS, DAMAGES, OR LIABILITY ARISING OUT OF OR RELATED TO YOUR USE OF VIA OS.`
