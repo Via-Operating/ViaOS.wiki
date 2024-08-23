@@ -4,11 +4,7 @@ Via is an open-sourced, free operating system designed to break rules of all ope
 
 ## Wiki contents
 
-
-
-
-
-
+[Welcome to the Via Wiki](Welcome-to-the-via-wiki)
 
 
 ## Legal
